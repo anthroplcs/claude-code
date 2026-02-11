@@ -1,0 +1,8 @@
+{
+  "name": "memecoin-research",
+  "description": "Research Solana memecoins - check price, holders, and contract security using RugCheck and GeckoTerminal APIs",
+  "version": "1.0.0",
+  "author": {
+    "name": "anthroplcs"
+  }
+}
